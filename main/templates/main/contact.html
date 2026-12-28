@@ -1,0 +1,133 @@
+
+{% extends 'main/base.html' %}
+
+{% block title %}Contact Me | Sarah Jane{% endblock %}
+
+{% block content %}
+
+<section class="relative min-h-screen overflow-hidden px-6 py-24">
+
+    <div class="absolute -right-40 top-20 h-96 w-96 rounded-full bg-rose-950/30 blur-[120px]"></div>
+
+    <div class="relative mx-auto max-w-6xl">
+
+        <div class="mb-16 text-center">
+            <p class="text-sm font-semibold uppercase tracking-[0.3em] text-rose-500">Get in touch</p>
+
+            <h1 class="mt-4 text-4xl font-bold md:text-6xl">
+                Let's <span class="text-rose-600">Connect.</span>
+            </h1>
+
+            <p class="mx-auto mt-5 max-w-2xl text-gray-400">
+                Have an opportunity, a project, or just want to say hello?
+                I'd love to hear from you.
+            </p>
+        </div>
+
+        <div class="grid gap-10 md:grid-cols-2">
+
+            <!-- Contact Information -->
+            <div class="rounded-3xl border border-white/10 bg-gradient-to-br from-[#190b10] to-[#090909] p-8 md:p-10">
+
+                <h2 class="text-2xl font-bold">Contact Information</h2>
+
+                <p class="mt-4 leading-7 text-gray-400">
+                    Feel free to reach out through my email or professional
+                    platforms. I'm open to discussing job opportunities
+                    and collaborations.
+                </p>
+
+                <div class="mt-10 space-y-7">
+
+                    <!-- Gmail -->
+<div class="flex items-center gap-5">
+    <div class="flex h-12 w-12 items-center justify-center rounded-xl bg-rose-950/60 text-xl text-rose-400">
+        @
+    </div>
+
+    <div>
+        <p class="text-sm text-gray-500">Email</p>
+        <a href="mailto:logdatsarahjaneb@gmail.com?subject=Portfolio%20Inquiry"
+           class="break-all font-medium text-white transition hover:text-rose-400">
+            logdatsarahjaneb@gmail.com
+        </a>
+    </div>
+</div>
+
+
+<!-- WhatsApp -->
+<div class="flex items-center gap-5">
+    <div class="flex h-12 w-12 items-center justify-center rounded-xl bg-rose-950/60 text-xl text-rose-400">
+        WA
+    </div>
+
+    <div>
+        <p class="text-sm text-gray-500">WhatsApp</p>
+        <a href="https://wa.me/639474305523"
+           target="_blank"
+           rel="noopener noreferrer"
+           class="font-medium text-white transition hover:text-rose-400">
+            Chat with me
+        </a>
+    </div>
+</div>
+
+
+<!-- Facebook -->
+<div class="flex items-center gap-5">
+    <div class="flex h-12 w-12 items-center justify-center rounded-xl bg-rose-950/60 text-xl text-rose-400">
+        f
+    </div>
+
+    <div>
+        <p class="text-sm text-gray-500">Facebook</p>
+        <a href="https://www.facebook.com/sarahjane.logdat"
+           target="_blank"
+           rel="noopener noreferrer"
+           class="font-medium text-white transition hover:text-rose-400">
+            Visit my Facebook
+        </a>
+    </div>
+</div>
+
+                </div>
+
+            </div>
+
+            <!-- Contact CTA -->
+            <div class="flex flex-col justify-center rounded-3xl border border-rose-900/40 bg-gradient-to-br from-[#300d19] via-[#17090e] to-black p-8 md:p-10">
+
+                <p class="text-sm font-semibold uppercase tracking-widest text-rose-400">
+                    Open to opportunities
+                </p>
+
+                <h2 class="mt-5 text-3xl font-bold leading-tight md:text-4xl">
+                    Let's build something meaningful together.
+                </h2>
+
+                <p class="mt-6 leading-8 text-gray-400">
+                    I'm interested in opportunities where I can contribute
+                    my technical skills, learn from experienced professionals,
+                    and grow as a developer.
+                </p>
+
+                
+
+                
+                <a href="mailto:logdatsarahjaneb@gmail.com?subject=Portfolio%20Inquiry"
+                    class="mt-9 inline-flex w-fit items-center gap-3 rounded-full bg-rose-800 px-8 py-4 font-semibold text-white transition duration-300 hover:-translate-y-1 hover:bg-rose-700 hover:shadow-xl hover:shadow-rose-900/30">
+
+                    Send Me an Email
+                    <span aria-hidden="true">→</span>
+
+                </a>
+
+             
+
+            </div>
+
+        </div>
+    </div>
+</section>
+
+{% endblock %}

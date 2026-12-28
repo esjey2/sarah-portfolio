@@ -1,0 +1,214 @@
+
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>{% block title %}Sarah Jane | Portfolio{% endblock %}</title>
+
+    <link rel="stylesheet" href="{% static 'main/css/output.css' %}">
+</head>
+
+<body class="bg-[#080808] text-white antialiased">
+
+    <!-- Navigation -->
+    <nav class="fixed top-0 z-50 w-full border-b border-white/10 bg-black/90 backdrop-blur-xl">
+
+        <div class="mx-auto flex max-w-7xl items-center justify-between px-5 py-4 md:px-8">
+
+            <!-- Logo -->
+            <a href="{% url 'home' %}" class="text-2xl font-bold tracking-wider">
+                Sarah<span class="text-rose-700">.</span>
+            </a>
+
+            <!-- Desktop Navigation -->
+            <div class="hidden items-center gap-6 text-sm text-gray-300 md:flex">
+
+                <a href="{% url 'home' %}" class="transition hover:text-rose-500">
+                    Home
+                </a>
+
+                <a href="{% url 'about' %}" class="transition hover:text-rose-500">
+                    About
+                </a>
+
+                <a href="{% url 'skills' %}" class="transition hover:text-rose-500">
+                    Skills
+                </a>
+
+                <a href="{% url 'projects' %}" class="transition hover:text-rose-500">
+                    Projects
+                </a>
+
+                <a href="{% url 'experience' %}" class="transition hover:text-rose-500">
+                    Experience
+                </a>
+
+                <a href="{% url 'contact' %}" class="transition hover:text-rose-500">
+                    Contact
+                </a>
+
+                <!-- Let's Talk Button -->
+                <a href="{% url 'contact' %}"
+                   class="rounded-full border border-rose-800 px-5 py-2 transition hover:bg-rose-900">
+                    Let's Talk
+                </a>
+
+            </div>
+
+            <!-- Mobile Hamburger Button -->
+            <button
+                id="menu-button"
+                type="button"
+                class="rounded-lg p-2 text-gray-300 transition hover:bg-white/10 hover:text-white focus:outline-none md:hidden"
+                aria-controls="mobile-menu"
+                aria-expanded="false"
+                aria-label="Open navigation menu">
+
+                <!-- Hamburger Icon -->
+                <svg id="menu-open-icon"
+                     class="h-6 w-6"
+                     fill="none"
+                     stroke="currentColor"
+                     viewBox="0 0 24 24">
+
+                    <path stroke-linecap="round"
+                          stroke-linejoin="round"
+                          stroke-width="2"
+                          d="M4 6h16M4 12h16M4 18h16"/>
+
+                </svg>
+
+                <!-- Close Icon -->
+                <svg id="menu-close-icon"
+                     class="hidden h-6 w-6"
+                     fill="none"
+                     stroke="currentColor"
+                     viewBox="0 0 24 24">
+
+                    <path stroke-linecap="round"
+                          stroke-linejoin="round"
+                          stroke-width="2"
+                          d="M6 18L18 6M6 6l12 12"/>
+
+                </svg>
+
+            </button>
+
+        </div>
+
+        <!-- Mobile Navigation Menu -->
+        <div id="mobile-menu"
+             class="hidden border-t border-white/10 bg-black px-5 py-5 md:hidden">
+
+            <div class="flex flex-col gap-5 text-sm text-gray-300">
+
+                <a href="{% url 'home' %}" class="transition hover:text-rose-500">
+                    Home
+                </a>
+
+                <a href="{% url 'about' %}" class="transition hover:text-rose-500">
+                    About
+                </a>
+
+                <a href="{% url 'skills' %}" class="transition hover:text-rose-500">
+                    Skills
+                </a>
+
+                <a href="{% url 'projects' %}" class="transition hover:text-rose-500">
+                    Projects
+                </a>
+
+                <a href="{% url 'experience' %}" class="transition hover:text-rose-500">
+                    Experience
+                </a>
+
+                <a href="{% url 'contact' %}" class="transition hover:text-rose-500">
+                    Contact
+                </a>
+
+                <!-- Mobile Let's Talk Button -->
+                <a href="{% url 'contact' %}"
+                   class="rounded-full border border-rose-800 px-5 py-3 text-center transition hover:bg-rose-900">
+                    Let's Talk
+                </a>
+
+            </div>
+
+        </div>
+
+    </nav>
+
+
+    <!-- Page Content -->
+    <main class="min-h-screen pt-20">
+
+        {% block content %}
+        {% endblock %}
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer class="border-t border-white/10 bg-black px-6 py-8 text-center">
+
+        <p class="text-sm text-gray-500">
+            © 2026 Sarah Jane Logdat. All rights reserved.
+        </p>
+
+    </footer>
+
+
+    <!-- Mobile Navigation Script -->
+    <script>
+
+        const menuButton = document.getElementById("menu-button");
+        const mobileMenu = document.getElementById("mobile-menu");
+
+        const openIcon = document.getElementById("menu-open-icon");
+        const closeIcon = document.getElementById("menu-close-icon");
+
+
+        // Toggle mobile menu
+        menuButton.addEventListener("click", () => {
+
+            const isOpen = !mobileMenu.classList.contains("hidden");
+
+            mobileMenu.classList.toggle("hidden");
+
+            openIcon.classList.toggle("hidden");
+            closeIcon.classList.toggle("hidden");
+
+            menuButton.setAttribute("aria-expanded", String(!isOpen));
+
+            menuButton.setAttribute(
+                "aria-label",
+                isOpen ? "Open navigation menu" : "Close navigation menu"
+            );
+
+        });
+
+
+        // Close menu after selecting a page
+        mobileMenu.querySelectorAll("a").forEach(link => {
+
+            link.addEventListener("click", () => {
+
+                mobileMenu.classList.add("hidden");
+
+                openIcon.classList.remove("hidden");
+                closeIcon.classList.add("hidden");
+
+                menuButton.setAttribute("aria-expanded", "false");
+                menuButton.setAttribute("aria-label", "Open navigation menu");
+
+            });
+
+        });
+
+    </script>
+
+</body>
+</html>

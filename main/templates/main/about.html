@@ -1,0 +1,103 @@
+
+{% extends 'main/base.html' %}
+
+{% block title %}About Me | Sarah Jane{% endblock %}
+
+{% block content %}
+
+<section class="relative min-h-screen overflow-hidden px-6 py-24">
+
+    <div class="absolute -right-40 top-20 h-96 w-96 rounded-full bg-rose-950/20 blur-[120px]"></div>
+
+    <div class="relative mx-auto max-w-7xl">
+
+        <div class="mb-16 text-center">
+            <p class="mb-3 text-sm font-semibold uppercase tracking-[0.3em] text-rose-500">Get to know me</p>
+            <h1 class="text-4xl font-bold md:text-6xl">
+                About <span class="text-rose-600">Me.</span>
+            </h1>
+            <p class="mx-auto mt-5 max-w-2xl text-gray-400">
+                A little introduction about who I am, what I do, and what drives me.
+            </p>
+        </div>
+
+        <div class="grid items-center gap-12 md:grid-cols-2">
+
+            <div class="relative">
+                <div class="absolute -inset-3 rounded-3xl bg-gradient-to-br from-rose-900/40 to-transparent blur-xl"></div>
+
+                <div class="relative rounded-3xl border border-rose-900/40 bg-[#11090c] p-8 md:p-10">
+                    
+
+                    <h2 class="mt-5 text-2xl font-bold">My Journey in Technology</h2>
+
+                    <p class="mt-5 leading-8 text-gray-400">
+                        I am a Computer Science graduate who is eager 
+                        to apply my knowledge and skills in a professional 
+                        environment. I enjoy learning new things, taking on 
+                        challenges, and finding practical solutions to 
+                        problems.
+                    </p>
+
+                    <p class="mt-5 leading-8 text-gray-400">
+                        Throughout my academic journey, I developed my 
+                        analytical, critical-thinking, communication, 
+                        and problem-solving skills through individual 
+                        and collaborative projects. I am adaptable, 
+                        open to new opportunities, and motivated to 
+                        continuously grow both personally and professionally.
+                    </p>
+                </div>
+            </div>
+
+            <div>
+                <p class="text-sm font-semibold uppercase tracking-widest text-rose-500">
+                    Who I am
+                </p>
+
+                <h2 class="mt-4 text-3xl font-bold leading-tight md:text-4xl">
+                    A journey of learning, growth, and new experiences.
+                </h2>
+
+                <p class="mt-6 leading-8 text-gray-400">
+                    My college years were filled with learning, challenges, and
+                    opportunities to discover my strengths. Through academic
+                    activities, individual tasks, and group projects, I developed
+                    my communication, teamwork, time management, and
+                    problem-solving skills. Each experience helped shape me
+                    both personally and academically.
+                </p>
+
+                <p class="mt-5 leading-8 text-gray-400">
+                    One of my major academic projects was a Web-Based
+                    Document Archiving System developed to help improve
+                    document organization and retrieval for a registrar office.
+                </p>
+
+                <p class="mt-5 leading-8 text-gray-400">
+                    As I begin my professional journey, I look forward to
+                    exploring new opportunities, applying the knowledge
+                    I gained in college, learning from new experiences,
+                    and continuing to grow both personally and professionally.
+                </p>
+
+                <div class="mt-10 grid grid-cols-2 gap-4">
+
+                    <div class="rounded-2xl border border-white/10 bg-white/[0.03] p-5">
+                        <h3 class="text-2xl font-bold text-rose-500">BSCS</h3>
+                        <p class="mt-2 text-sm text-gray-400">Bachelor of Science in Computer Science</p>
+                    </div>
+
+                    <div class="rounded-2xl border border-white/10 bg-white/[0.03] p-5">
+                        <h3 class="text-2xl font-bold text-rose-500">Web</h3>
+                        <p class="mt-2 text-sm text-gray-400">Development</p>
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+{% endblock %}

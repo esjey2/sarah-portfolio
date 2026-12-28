@@ -1,0 +1,490 @@
+
+{% extends 'main/base.html' %}
+{% load static %}
+
+{% block content %}
+
+<section class="min-h-screen bg-[#09090d] px-6 py-16 text-white">
+    <div class="mx-auto max-w-7xl">
+
+        <!-- PAGE HEADER -->
+        <div class="mb-16 text-center">
+            <p class="mb-3 text-sm font-semibold uppercase tracking-[0.3em] text-rose-400">
+                My Work
+            </p>
+
+            <h1 class="text-4xl font-bold sm:text-5xl">
+                Featured <span class="text-rose-500">Projects</span>
+            </h1>
+
+            <p class="mx-auto mt-5 max-w-2xl text-gray-400">
+                A collection of projects and creative work showcasing my
+                experience in web development, database management, and
+                digital content creation.
+            </p>
+        </div>
+
+
+        <!-- PROJECT 01 -->
+        <div class="mb-20">
+
+            <div class="mb-7">
+                <p class="text-sm font-semibold uppercase tracking-widest text-rose-400">
+                    01 / Academic Project
+                </p>
+
+                <h2 class="mt-2 text-3xl font-bold">
+                    Document Archiving System
+                </h2>
+
+                <p class="mt-2 text-gray-400">
+                    St. Jude College Dasmariñas Cavite Inc.
+                </p>
+            </div>
+
+            <!-- Project description -->
+            <div class="grid gap-6 lg:grid-cols-3">
+
+                <div class="rounded-2xl border border-white/10 bg-white/[0.04] p-6 lg:col-span-2">
+                    <h3 class="mb-3 text-xl font-semibold">About the Project</h3>
+
+                    <p class="leading-7 text-gray-400">
+                        A web-based application developed for the Registrar
+                        Office to organize, manage, search, and archive student
+                        documents. It provides a centralized platform for
+                        managing records and controlling access to information.
+                    </p>
+
+                    <div class="mt-6">
+                        <h4 class="mb-3 text-sm font-semibold text-gray-300">
+                            Technologies Used
+                        </h4>
+
+                        <div class="flex flex-wrap gap-2">
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">Django</span>
+                            <span class="tech-tag">PostgreSQL</span>
+                            <span class="tech-tag">AWS S3</span>
+                            <span class="tech-tag">HTML & CSS</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="rounded-2xl border border-rose-500/20 bg-gradient-to-br from-[#2a101d] to-[#120d13] p-6">
+                    <h3 class="mb-5 text-xl font-semibold">Project Details</h3>
+
+                    <div class="space-y-4 text-sm">
+                        <div>
+                            <p class="text-gray-500">My Role</p>
+                            <p class="mt-1 font-medium">Project Leader & Developer</p>
+                        </div>
+
+                        <div>
+                            <p class="text-gray-500">Project Type</p>
+                            <p class="mt-1 font-medium">Web Application</p>
+                        </div>
+
+                        <div>
+                            <p class="text-gray-500">Development Method</p>
+                            <p class="mt-1 font-medium">Agile – Iterative Development</p>
+                        </div>
+
+                        <div>
+                            <p class="text-gray-500">Main Users</p>
+                            <p class="mt-1 font-medium">Registrar Personnel</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+
+            <!-- FEATURES -->
+            <div class="mt-8">
+                <h3 class="mb-4 text-xl font-semibold">Key Features</h3>
+
+                <div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+
+                    <div class="feature-card">
+                        <h4 class="font-semibold text-rose-300">Dashboard</h4>
+                        <p class="mt-2 text-sm text-gray-400">
+                            Overview of students, registrars, and document statistics.
+                        </p>
+                    </div>
+
+                    <div class="feature-card">
+                        <h4 class="font-semibold text-rose-300">Document Management</h4>
+                        <p class="mt-2 text-sm text-gray-400">
+                            Upload, organize, search, and manage student documents.
+                        </p>
+                    </div>
+
+                    <div class="feature-card">
+                        <h4 class="font-semibold text-rose-300">Document Archiving</h4>
+                        <p class="mt-2 text-sm text-gray-400">
+                            Archive and restore previously stored documents.
+                        </p>
+                    </div>
+
+                    <div class="feature-card">
+                        <h4 class="font-semibold text-rose-300">Student Management</h4>
+                        <p class="mt-2 text-sm text-gray-400">
+                            Manage student records and related information.
+                        </p>
+                    </div>
+
+                    <div class="feature-card">
+                        <h4 class="font-semibold text-rose-300">User Management</h4>
+                        <p class="mt-2 text-sm text-gray-400">
+                            Create, edit, and manage system user accounts.
+                        </p>
+                    </div>
+
+                    <div class="feature-card">
+                        <h4 class="font-semibold text-rose-300">Access Control</h4>
+                        <p class="mt-2 text-sm text-gray-400">
+                            Restrict system functions according to user permissions.
+                        </p>
+                    </div>
+
+                </div>
+            </div>
+
+
+            <!-- SCREENSHOTS -->
+            <div class="mt-12">
+                <div class="mb-6">
+                    <h3 class="text-2xl font-bold">System Screenshots</h3>
+                    <p class="mt-2 text-sm text-gray-400">
+                        Click an image to view it in full size.
+                    </p>
+                </div>
+
+                <div class="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+
+                    {% with folder="main/images/document-archiving/" %}
+                    <div class="gallery-item">
+                        <button class="gallery-button" data-image="{% static 'main/images/document-archiving/dashboard1.jpg' %}" data-title="Dashboard Overview">
+                            <img src="{% static 'main/images/document-archiving/dashboard1.jpg' %}" alt="Dashboard overview">
+                        </button>
+                        <p class="gallery-title">Dashboard Overview</p>
+                    </div>
+
+                    <div class="gallery-item">
+                        <button class="gallery-button" data-image="{% static 'main/images/document-archiving/dashboard2.jpg' %}" data-title="Dashboard – Additional View">
+                            <img src="{% static 'main/images/document-archiving/dashboard2.jpg' %}" alt="Dashboard additional view">
+                        </button>
+                        <p class="gallery-title">Dashboard – Additional View</p>
+                    </div>
+
+                    <div class="gallery-item">
+                        <button class="gallery-button" data-image="{% static 'main/images/document-archiving/archive.jpg' %}" data-title="Archived Documents">
+                            <img src="{% static 'main/images/document-archiving/archive.jpg' %}" alt="Archived documents">
+                        </button>
+                        <p class="gallery-title">Archived Documents</p>
+                    </div>
+
+                    <div class="gallery-item">
+                        <button class="gallery-button" data-image="{% static 'main/images/document-archiving/edit-users.jpg' %}" data-title="Edit User Form">
+                            <img src="{% static 'main/images/document-archiving/edit-users.jpg' %}" alt="Edit user form">
+                        </button>
+                        <p class="gallery-title">Edit User Form</p>
+                    </div>
+
+                    <div class="gallery-item">
+                        <button class="gallery-button" data-image="{% static 'main/images/document-archiving/files.jpg' %}" data-title="Document Management">
+                            <img src="{% static 'main/images/document-archiving/files.jpg' %}" alt="Document management">
+                        </button>
+                        <p class="gallery-title">Document Management</p>
+                    </div>
+
+                    <div class="gallery-item">
+                        <button class="gallery-button" data-image="{% static 'main/images/document-archiving/login.jpg' %}" data-title="Login Page">
+                            <img src="{% static 'main/images/document-archiving/login.jpg' %}" alt="Login page">
+                        </button>
+                        <p class="gallery-title">Login Page</p>
+                    </div>
+
+                    <div class="gallery-item">
+                        <button class="gallery-button" data-image="{% static 'main/images/document-archiving/students.jpg' %}" data-title="Student Management">
+                            <img src="{% static 'main/images/document-archiving/students.jpg' %}" alt="Student management">
+                        </button>
+                        <p class="gallery-title">Student Management</p>
+                    </div>
+
+                    <div class="gallery-item">
+                        <button class="gallery-button" data-image="{% static 'main/images/document-archiving/users.jpg' %}" data-title="User Management">
+                            <img src="{% static 'main/images/document-archiving/users.jpg' %}" alt="User management">
+                        </button>
+                        <p class="gallery-title">User Management</p>
+                    </div>
+                    {% endwith %}
+
+                </div>
+            </div>
+
+        </div>
+
+
+        <!-- DIVIDER -->
+        <div class="my-16 h-px bg-gradient-to-r from-transparent via-rose-500/40 to-transparent"></div>
+
+
+        <!-- PROJECT 02 -->
+        <div class="mb-20">
+
+            <div class="mb-7">
+                <p class="text-sm font-semibold uppercase tracking-widest text-rose-400">
+                    02 / Internship Experience
+                </p>
+
+                <h2 class="mt-2 text-3xl font-bold">James Polymers</h2>
+
+                <p class="mt-2 text-gray-400">
+                    James Polymers Manufacturing Corp.
+                </p>
+            </div>
+
+
+            <div class="grid gap-6 lg:grid-cols-3">
+
+                <div class="rounded-2xl border border-white/10 bg-white/[0.04] p-6 lg:col-span-2">
+                    <h3 class="mb-3 text-xl font-semibold">About the Experience</h3>
+
+                    <p class="leading-7 text-gray-400">
+                        During my internship, I primarily handled website 
+                        maintenance and updates to help keep the company's 
+                        website accurate and up to date. I also created and 
+                        edited promotional advertisements for the company's 
+                        products and assisted in managing its TikTok Shop, 
+                        including updating product content and supporting 
+                        its online presence.
+                    </p>
+
+                    <div class="mt-6">
+                        <h4 class="mb-3 text-sm font-semibold text-gray-300">
+                            Technologies & Tools
+                        </h4>
+
+                        <div class="flex flex-wrap gap-2">
+                            <span class="tech-tag">Website Maintenance</span>
+                            <span class="tech-tag">Website Content Updates</span>
+                            <span class="tech-tag">Advertisement Editing</span>
+                            <span class="tech-tag">Product Promotion</span>
+                            <span class="tech-tag">TikTok Shop Management</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="rounded-2xl border border-rose-500/20 bg-gradient-to-br from-[#2a101d] to-[#120d13] p-6">
+                    <h3 class="mb-5 text-xl font-semibold">Internship Details</h3>
+
+                    <div class="space-y-4 text-sm">
+                        <div>
+                            <p class="text-gray-500">Position</p>
+                            <p class="mt-1 font-medium">IT Intern</p>
+                        </div>
+
+                        <div>
+                            <p class="text-gray-500">Department</p>
+                            <p class="mt-1 font-medium">IT & Marketing</p>
+                        </div>
+
+                        <div>
+                            <p class="text-gray-500">Duration</p>
+                            <p class="mt-1 font-medium">March – May 2026</p>
+                        </div>
+
+                        <div>
+                            <p class="text-gray-500">Training Hours</p>
+                            <p class="mt-1 font-medium">280 Hours</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+
+            <!-- INTERNSHIP WORK GALLERY -->
+            <div class="mt-12">
+                <h3 class="mb-2 text-2xl font-bold">Website & Creative Works</h3>
+
+                <p class="mb-6 text-sm text-gray-400">
+                    Selected website screenshots and digital content created during my internship.
+                </p>
+
+                <div class="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+
+                    <div class="gallery-item">
+                        <button class="gallery-button" data-image="{% static 'main/images/james-polymers/home1.jpg' %}" data-title="James Polymers Homepage">
+                            <img src="{% static 'main/images/james-polymers/home1.jpg' %}" alt="James Polymers homepage">
+                        </button>
+                        <p class="gallery-title">Company Website – Part 1</p>
+                    </div>
+
+                    <div class="gallery-item">
+                        <button class="gallery-button" data-image="{% static 'main/images/james-polymers/home2.jpg' %}" data-title="James Polymers Website">
+                            <img src="{% static 'main/images/james-polymers/home2.jpg' %}" alt="James Polymers website">
+                        </button>
+                        <p class="gallery-title">Company Website – Part 2</p>
+                    </div>
+
+                    <div class="gallery-item">
+                        <button class="gallery-button" data-image="{% static 'main/images/james-polymers/tiktok.jpg' %}" data-title="TikTok Creative Work">
+                            <img src="{% static 'main/images/james-polymers/tiktok.jpg' %}" alt="TikTok creative work">
+                        </button>
+                        <p class="gallery-title">TikTok Creative Content</p>
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+
+
+        <!-- CONTACT CTA -->
+        <div class="rounded-2xl border border-rose-500/20 bg-gradient-to-r from-[#2a101d] to-[#120d13] px-6 py-12 text-center sm:px-12">
+            <h2 class="text-2xl font-bold sm:text-3xl">
+                Interested in working together?
+            </h2>
+
+            <p class="mx-auto mt-3 max-w-xl text-gray-400">
+                I'm open to opportunities where I can apply my skills,
+                learn new technologies, and contribute to meaningful projects.
+            </p>
+
+            <a href="{% url 'contact' %}"
+               class="mt-7 inline-block rounded-lg bg-rose-700 px-7 py-3 font-semibold transition hover:bg-rose-600">
+                Contact Me
+            </a>
+        </div>
+
+    </div>
+</section>
+
+
+<!-- IMAGE PREVIEW -->
+<div id="imageLightbox"
+     class="fixed inset-0 z-50 hidden items-center justify-center bg-black/95 p-5">
+
+    <button id="closeLightbox"
+            class="absolute right-6 top-5 text-4xl text-white hover:text-rose-400"
+            aria-label="Close image preview">
+        &times;
+    </button>
+
+    <div class="w-full max-w-6xl text-center">
+        <img id="lightboxImage"
+             src=""
+             alt=""
+             class="mx-auto max-h-[80vh] max-w-full rounded-lg object-contain">
+
+        <p id="lightboxTitle" class="mt-4 text-lg font-semibold"></p>
+    </div>
+</div>
+
+
+<!-- GALLERY STYLES -->
+<style>
+    .tech-tag {
+        border: 1px solid rgba(244, 63, 94, 0.25);
+        background: rgba(244, 63, 94, 0.08);
+        color: #fda4af;
+        padding: 7px 12px;
+        border-radius: 8px;
+        font-size: 13px;
+    }
+
+    .feature-card {
+        border: 1px solid rgba(255,255,255,0.1);
+        background: rgba(255,255,255,0.03);
+        border-radius: 12px;
+        padding: 20px;
+        transition: 0.3s ease;
+    }
+
+    .feature-card:hover {
+        border-color: rgba(244,63,94,0.5);
+        transform: translateY(-3px);
+    }
+
+    .gallery-item {
+        overflow: hidden;
+    }
+
+    .gallery-button {
+        display: flex;
+        width: 100%;
+        aspect-ratio: 16 / 9;
+        align-items: center;
+        justify-content: center;
+        overflow: hidden;
+        border: 1px solid rgba(255,255,255,0.12);
+        border-radius: 12px;
+        background: #15151b;
+        cursor: zoom-in;
+    }
+
+    .gallery-button img {
+        width: 100%;
+        height: 100%;
+        object-fit: contain;
+        transition: transform 0.4s ease;
+    }
+
+    .gallery-button:hover img {
+        transform: scale(1.04);
+    }
+
+    .gallery-title {
+        margin-top: 12px;
+        font-size: 14px;
+        font-weight: 600;
+        color: #e5e7eb;
+    }
+</style>
+
+
+<!-- LIGHTBOX SCRIPT -->
+<script>
+    document.addEventListener("DOMContentLoaded", function () {
+        const lightbox = document.getElementById("imageLightbox");
+        const previewImage = document.getElementById("lightboxImage");
+        const previewTitle = document.getElementById("lightboxTitle");
+        const closeButton = document.getElementById("closeLightbox");
+
+        function closePreview() {
+            lightbox.classList.add("hidden");
+            lightbox.classList.remove("flex");
+            previewImage.src = "";
+            document.body.style.overflow = "";
+        }
+
+        document.querySelectorAll(".gallery-button").forEach(button => {
+            button.addEventListener("click", function () {
+                previewImage.src = this.dataset.image;
+                previewTitle.textContent = this.dataset.title;
+
+                lightbox.classList.remove("hidden");
+                lightbox.classList.add("flex");
+                document.body.style.overflow = "hidden";
+            });
+        });
+
+        closeButton.addEventListener("click", closePreview);
+
+        lightbox.addEventListener("click", function (event) {
+            if (event.target === lightbox) {
+                closePreview();
+            }
+        });
+
+        document.addEventListener("keydown", function (event) {
+            if (event.key === "Escape" && !lightbox.classList.contains("hidden")) {
+                closePreview();
+            }
+        });
+    });
+</script>
+
+{% endblock %}

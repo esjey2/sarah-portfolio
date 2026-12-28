@@ -1,0 +1,83 @@
+
+{% extends 'main/base.html' %}
+{% load static %}
+{% block title %}Home | Sarah Jane{% endblock %}
+
+{% block content %}
+
+<section class="relative flex min-h-[90vh] items-center overflow-hidden">
+
+    <!-- Background Glow -->
+    <div class="absolute -left-40 top-20 h-96 w-96 rounded-full bg-rose-950/30 blur-[120px]"></div>
+    <div class="absolute -right-40 bottom-0 h-96 w-96 rounded-full bg-red-950/20 blur-[120px]"></div>
+
+    <div class="relative mx-auto grid max-w-7xl items-center gap-16 px-6 py-20 md:grid-cols-2">
+
+        <!-- Introduction -->
+        <div>
+            <p class="mb-5 text-sm font-semibold uppercase tracking-[0.3em] text-rose-500">
+                Computer Science Graduate
+            </p>
+
+            <h1 class="text-5xl font-bold leading-tight tracking-tight md:text-7xl">
+                Hello, I'm
+                <span class="block bg-gradient-to-r from-rose-500 to-red-800 bg-clip-text text-transparent">
+                    Sarah Jane.
+                </span>
+            </h1>
+
+            <h2 class="mt-6 text-2xl font-medium text-gray-300">
+                Fresh Computer Science Graduate
+            </h2>
+
+            <p class="mt-6 max-w-xl leading-8 text-gray-400">
+                I am a fresh Computer Science graduate eager to 
+                begin my professional career and explore opportunities
+                where I can apply my knowledge, develop new skills, 
+                and gain valuable experience. I am adaptable, motivated, 
+                and open to learning new things. I look forward to 
+                contributing my skills, taking on new challenges, 
+                and growing professionally.
+            </p>
+
+            <div class="mt-10 flex flex-wrap gap-4">
+
+                <a href="{% url 'projects' %}"
+                   class="rounded-full bg-rose-800 px-8 py-3 font-medium transition hover:bg-rose-700 hover:shadow-lg hover:shadow-rose-900/30">
+                    View My Projects
+                </a>
+
+                <a href="{% url 'contact' %}"
+                   class="rounded-full border border-white/20 px-8 py-3 font-medium transition hover:border-rose-600 hover:text-rose-400">
+                    Contact Me
+                </a>
+
+            </div>
+        </div>
+
+        <!-- Profile Image -->
+        <div class="flex justify-center md:justify-end">
+
+            <div class="relative h-72 w-72 md:h-[420px] md:w-[420px]">
+
+                <div class="absolute inset-0 rounded-full bg-gradient-to-br from-rose-700 to-black blur-2xl opacity-40"></div>
+
+                <div class="relative flex h-full w-full items-center justify-center overflow-hidden rounded-full border border-rose-900/60 bg-gradient-to-br from-[#241016] to-black">
+
+                    <img src="{% static 'main/images/profile.jpg' %}"
+                         alt="Sarah Jane"
+                         class="h-full w-full object-cover"
+                         onerror="this.style.display='none';">
+
+                    
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+{% endblock %}
